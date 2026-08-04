@@ -68,9 +68,6 @@ html,body{
     gap: 1rem;
     text-align: center;
 }
-/* .navbar .hii .logo h1{
-    color: red;
-} */
 .navbar .hii .logo{
     background-image: url('./assets/rakuten_logo.png');
     height:50px;
@@ -84,7 +81,6 @@ html,body{
     display: flex;
     justify-content: space-between;
     border: 1px solid black;
-
 }
 .navbar .hii .search_container input{
     height: 100%;
@@ -161,7 +157,6 @@ html,body{
 .navbar .hlo select:hover,.navbar .hlo p:hover{
     background-color: rgba(235, 91, 91, 0.27);
     color: red;
-
 }
 .navbar .hlo p{
     font-weight: 600;
@@ -253,38 +248,7 @@ section .box .box2{
 section .head{
     height: 10%;
     width: 75%;
-    /* background-color:red; */
     padding-top: 10px;
-}
-/* section .head1{
-     margin-top: -110px;
-} */
-section .head2{
-    margin-top: -130px;
-}
-section .head3{
-    margin-top: -150px;
-}
-section .h1{
-    margin-top: -140px; 
-}
-section .h2{
-    margin-top: -280px; 
-}
-section .h3{
-    margin-top: -310px; 
-}
-section .h4{
-    margin-top: -410px; 
-}
-section .h5{
-    margin-top: -440px; 
-}
-section .h6{
-    margin-top: -470px; 
-}
-section .h8{
-    margin-top: -580px; 
 }
 section .container{
     height: 90%;
@@ -293,13 +257,11 @@ section .container{
     flex-wrap: nowrap;
     align-items: center;
     justify-content: center;
-    /* padding-left: 20%; */
     margin-top: -30px;
 }
 section .head span{
     font-size: 1.2rem;
     font-weight: 700;
-    /* padding: 10px; */
     cursor: pointer;
 }
 section .head span i{
@@ -324,8 +286,6 @@ section .container .card:hover{
 section .container .card .img{
     height: 65%;
     width:80%;
-    /* background-size: cover;
-    background-position: center; */
     object-fit: cover;
     object-position: center;
 }
@@ -353,10 +313,6 @@ section .box01{
     display: flex;
     padding-right: 6%;
     transition: all 0.3s ease-in-out;
-    /* margin-top: -10px; */
-    /* margin-bottom: 100px; */
-    /* justify-content: center;
-    align-items: center; */
 }
 section .box01:hover{
     transform: translateY(-10px);
@@ -371,7 +327,6 @@ section .box01 .box22 {
 section .box01 .box11{
     height: 100%;
     width: 40%;
-    /* background-color: red; */
     display: flex;
     flex-direction: column;
     align-items: start;
@@ -433,14 +388,12 @@ section .box01 .box02 .content{
     padding: 3rem;
     justify-content: center;
     border: 1px solid rgba(0, 0, 0, 0.186);
-
 }
 section .box01 .box02 .img div{
    height: 80%;
    width: 50%; 
    background-size: cover;
    background-position: center;
-
 }
 section .box01 .box02 .content p span{
     text-decoration: underline;
@@ -448,18 +401,6 @@ section .box01 .box02 .content p span{
 section .box01 .box02 .content>:last-child{
     font-weight: 700;
     font-size: 1.5rem;
-}
-section .head4{
-    margin-top: -170px;
-}
-section .head5{
-    margin-top: -330px;
-}
-section .h7{
-    margin-top: -500px; 
-}
-section .h9{
-    margin-top: -870px; 
 }
 section .container .card1{
     height: 75%;
@@ -486,9 +427,7 @@ section .last{
     text-align: center;
     gap: 20px;
     border-bottom: 1px solid rgba(102, 101, 101, 0.242);
-    /* margin-top: -850px; */
     border-top:1px solid rgba(102, 101, 101, 0.242) ;
-    /* padding: -500px 0; */
 }
 section .last .btn{
     width: 170px;
@@ -501,7 +440,6 @@ section .last .btn:hover{
 section .last h2{
     font-size: 2.2rem;
     font-weight:400;
-    /* margin-top: -200px; */
 }
 section .last i{
     font-size: 3.2rem;
@@ -509,8 +447,6 @@ section .last i{
 section .faq{
     width: 75%;
     height: 100%;
-    /* margin-top: -990px; */
-
 }
 details p{
     padding: 20px;
@@ -641,10 +577,8 @@ section .payment .p2 .left a{
      padding: 15px 10px;
      border: none;
 }
-
 section .payment .p2 .left a:hover{
-    background-color: #e5e5e5;
-   
+    background-color: #e5e5e5;  
 }
 section .payment .p2 .right{
     display: flex;
@@ -658,10 +592,8 @@ section .end{
     height: 50%;
     width: 75%;
     display: flex;
-    /* flex-direction: row; */
     justify-content: space-between;
     align-items: center;
-    /* background-color: red; */
 }
 section .end .logoo{
     width: 20%;
