@@ -353,7 +353,6 @@ section .box01{
     display: flex;
     padding-right: 6%;
     transition: all 0.3s ease-in-out;
-    flex-direction: column;
     /* margin-top: -10px; */
     /* margin-bottom: 100px; */
     /* justify-content: center;
@@ -399,7 +398,7 @@ section .box01 .box11 h2{
 section .bx{
     background-color: white;
     flex-direction: column;
-    gap: 20px;
+    /* gap: 20px; */
     padding-right: 0;
     margin-top: -25px;
     cursor: pointer;
@@ -487,7 +486,7 @@ section .last{
     text-align: center;
     gap: 20px;
     border-bottom: 1px solid rgba(102, 101, 101, 0.242);
-    margin-top: -850px;
+    /* margin-top: -850px; */
     border-top:1px solid rgba(102, 101, 101, 0.242) ;
     /* padding: -500px 0; */
 }
@@ -507,7 +506,7 @@ section .last i{
 section .faq{
     width: 75%;
     height: 100%;
-    margin-top: -990px;
+    /* margin-top: -990px; */
 
 }
 details p{
@@ -534,7 +533,6 @@ summary {
     cursor: pointer;
     font-size: 1.1em;
     padding: 10px;
-
 }
 details[open] {
     background-color: #eaeaea;
@@ -545,8 +543,9 @@ section .main{
     flex-direction: column;
     align-items: center;
     justify-content: space-around;
-    height: 120%;
+    height: 100%;
     width: 100%;
+    gap: 20px;
 }
 section .main .first{
     display: flex;
@@ -594,7 +593,7 @@ section .main .first .ok p{
     padding: 10px 15px;
 }
 section .payment{
-    height: 80%;
+    height: 100%;
     width: 75%;
     display: flex;
     justify-content: center;
@@ -602,11 +601,12 @@ section .payment{
     flex-direction: column;
 }
 section .payment .p1{
+    height: 35%;
     width: 100%;
     border-top: 1px solid rgba(102, 101, 101, 0.242);
-    margin-bottom: 120px;
+    /* margin-bottom: 120px; */
     border-bottom:1px solid rgba(102, 101, 101, 0.242); 
-    padding: 20px 0;
+    /* padding: 5px 0; */
     justify-content: center;
     align-items: center;
     display: flex;
@@ -617,10 +617,13 @@ section .payment .p1 img{
     width: 30px;
 }
 section .payment .p2{
+    height: 35%;
     width: 100%;
     display: flex;
     justify-content: space-between;
-    margin-top: -100px;
+    align-items: center;
+    text-align: center;
+    /* margin-top: -50px; */
     font-size: 0.9rem;
 }
 section .payment .p2 .left{
@@ -636,6 +639,7 @@ section .payment .p2 .right p{
     padding: 0 20px;
 }
 section .end{
+    height: 50%;
     width: 75%;
     display: flex;
     /* flex-direction: row; */
