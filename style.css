@@ -495,6 +495,9 @@ section .last .btn{
     font-size: 1rem; 
     font-weight: 600;
 }
+section .last .btn:hover{
+    cursor: pointer;
+}
 section .last h2{
     font-size: 2.2rem;
     font-weight:400;
@@ -629,6 +632,19 @@ section .payment .p2{
 section .payment .p2 .left{
     display: flex;
     gap: 15px;
+    align-items: center;
+}
+section .payment .p2 .left img{
+    cursor: pointer;
+}
+section .payment .p2 .left a{
+     padding: 15px 10px;
+     border: none;
+}
+
+section .payment .p2 .left a:hover{
+    background-color: #e5e5e5;
+   
 }
 section .payment .p2 .right{
     display: flex;
